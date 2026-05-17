@@ -1,0 +1,8 @@
+{
+  "name": "Vyla",
+  "description": "AI-powered creator operating system for beginner Indian content creators. Discover trends, generate scripts perfectly tailored for virality, and manage your creator workflow effortlessly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
